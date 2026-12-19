@@ -8,33 +8,29 @@
   1. Praticar todos os elementos da disciplina na construção de um jogo eletrônico
 
 ---
-## FIXME [título do jogo]
+## Cats Bond
 
 ### Resumo do jogo
 
-FIXME [Um paragráfo descrevendo o jogo]
+É um jogo de plataforma e ação single player(um jogador). Tem duas fases, uma com 4 inimigos fracos e outra com um boss.
 
-FIXME [Um paragráfo descrevendo o tipo do jogo e suas metáforas]
+É um jogo de plataforma e ação. Se passa no bosque do CNAT, onde tem alguns ratos que estão trabalhando para o Wither Cat(boss). após derrotar esses ratos, ele acha o covil do Wither Cat, que fica no esgoto do CNAT e o derrota para recuperar a paz do seu povo.
 
-FIXME [O que faz o jogador ganhar? O que faz perder?]
+O jogador ganha se derrotar o boss e perde se perder as 5 vidas. pode perder vidas ao encostar em algum inimigo ou recebendo algum ataque.
 
 ### Design do jogo
 
-FIXME [Link para o figma] ou [Rascunhos das telas em papel]
+A jogabilidade é bem parecida com o Hollow Knight, podendo atacar, dar dash e um ataque que nos empurra para a direção oposta quando acertado, e também somos empurrados para a direção oposta quando levamos dano.
 
-FIXME [Elementos áudio visuais do jogo (sprites, fundos, etc) são autorais ou de terceiros? construídos ou baixados de qual lugar?]
-
-FIXME [Descreva a jogabilidade]
-
-FIXME [Qual a engine ([pygame](https://www.pygame.org/), [pygame zero](https://pygame-zero.readthedocs.io/), [godot](https://godotengine.org/), [unreal](https://www.unrealengine.com/), [unity](https://unity.com/), [GameMaker](https://gamemaker.io/), [construct](https://www.construct.net/), [love2d](https://love2d.org/), [cry engine](https://www.cryengine.com/), [gideros](https://www.gideros.rocks/))? Por que escolheram a engine?]
+O jogo foi feito totalmente em pygame. Escolhemos o pygame porque é fácil de mexer e também porque é em python, linguagem que aprendemos desde o inicio do ano.
 
 ### Demo do jogo
 
-FIXME [Vídeo do jogo]
+https://youtu.be/Qv0qxT50GTE
 
-FIXME [Como fazer para jogar?]
+Apenas baixar os arquivos do repositório e executar no Visual Studio Code, mas tem que baixar o python e o pygame-ce
 
 ---
 ## Equipe
 
-FIXME [Link para cada pessoa da equipe. pode conter avatares e fotos.]
+[Kaxassa](https://github.com/kkauankauan19x) | [Malu](https://github.com/mari1aluyza) | [Jeladu](https://github.com/jvsziinn)
