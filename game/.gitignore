@@ -1,0 +1,17 @@
+# Byte-compiled / otimizados / DLLs
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs e editores
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
